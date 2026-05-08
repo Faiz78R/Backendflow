@@ -1,0 +1,102 @@
+What is server ?
+A server is a system or program that listens to client requests, processes them, and sends back a response over a network.
+
+What is a Package?
+A package is a ready-made code/library that you can use in your project.
+npm is a tool used to install and manage packages in Node.js projects.	
+Package is stored in the node modules folder of our system.
+package.json is a file that contains project details and manages dependencies .
+package-lock.json stores the exact versions of dependencies to ensure consistent installation
+
+ Creating and starting server using express.js.
+	
+1.npm init -y is used to quickly generate a package.json file with default values.
+2. npm install express
+
+What is express ?
+•	Express.js is a lightweight Node.js framework used to build scalable web applications and REST APIs.
+•	It helps you: Create APIs ,Handle routes (URLs) ,Manage requests & responses.
+
+ In Express:
+•	req (request) → data coming from client 
+•	res (response) → data you send back to client
+
+
+What is API ?
+It is a way for client and server to communicate.
+
+REST API ?
+REST (Representational State Transfer): The most popular web architecture. It uses standard HTTP methods (GET, POST, PUT, DELETE) and is known for being lightweight and scalable.
+GET: To fetch data from server
+POST: To send data to server
+PATCH: When data already on server and we want to update that data
+DELETE: to delete data on server
+
+✅ What is Status Code?
+👉 Status code is a number sent by server to tell request success or error
+📌 Common Status Codes:
+•	200 → Success ✅ 
+•	201 → Created ✅ 
+•	400 → Bad request ❌ 
+•	401 → Unauthorized ❌ 
+•	404 → Not found ❌ 
+•	500 → Server error ❌
+
+
+👉 MongoDB Atlas = cloud database (online MongoDB)
+What is mongoos ?
+•	Mongoose is a ODM library used in node.js to work with MongoDB easily. It provides a structured Way to define schemas and            interact with database. 
+•	Mongoose add structure ,validation and easily methods to manage data.
+
+What is Schema ?
+Schema defines the structure of data while model is used to interact with the collection based on that schema.
+Models……> schema.js
+ 
+
+what is validation, verification, authentication, authorization?
+	
+1. Validation
+Checking if input data is correct or not.
+Example:
+•	Email format correct? 
+•	Password length 8+?,
+•	 Phone number valid?
+	
+2. Verification
+Checking if something is true or confirmed.
+Example:
+•	OTP verification 
+•	Email verification 
+•	Verify user account
+
+3. Authentication
+Checking WHO the user is.
+Example:
+•	Login with email/password 
+•	JWT token 
+•	Google login 
+If credentials are correct → user is authenticated.
+
+4. Authorization
+Checking WHAT the user is allowed to do. 
+Example:
+•	Admin can delete users 
+•	Normal user cannot
+
+TOKEN BASED AUTHENTICATION
+Token-based authentication means:
+👉 After login/regiseter, server gives a unique token to the every single user.
+👉 User sends that token with every request.
+👉 Server checks token and allows access.
+	
+“Cookies are small pieces of data(token) stored in the browser. They are commonly used for session management and authentication, where the browser automatically sends the cookie with each request to the server.
+
+ 
+
+
+
+
+
+
+
+
