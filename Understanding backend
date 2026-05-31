@@ -1,7 +1,7 @@
-What is server ?
+##What is server ?
 A server is a system or program that listens to client requests, processes them, and sends back a response over a network.
 
-What is a Package?
+##What is a Package?
 A package is a ready-made code/library that you can use in your project.
 npm is a tool used to install and manage packages in Node.js projects.	
 Package is stored in the node modules folder of our system.
